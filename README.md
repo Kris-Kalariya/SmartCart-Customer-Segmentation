@@ -57,6 +57,8 @@ Created intelligent features:
 ---
 
 ## 📂 Project Structure
+
+```
 SmartCart-Customer-Segmentation/
 │
 ├── data/
@@ -80,7 +82,7 @@ SmartCart-Customer-Segmentation/
 ├── app.py
 ├── requirements.txt
 └── README.md
-
+```
 
 ---
 
